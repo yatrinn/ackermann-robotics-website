@@ -11,10 +11,11 @@
 - [Robotics in Reutlingen / Metzingen / Tübingen](https://ackermann-robotics.org/robotik-reutlingen/): technicians in the Neckar-Alb region
 - [Cognitive robotics explained](https://ackermann-robotics.org/kognitive-robotik/)
 - [Physical AI in production](https://ackermann-robotics.org/physical-ai-produktion/)
-- [What a production robot costs: buy vs. rent](https://ackermann-robotics.org/roboter-kosten/)
-- [Robot as a Service / renting a robot](https://ackermann-robotics.org/roboter-mieten/)
+- [What a production robot costs in 2026: cobot, industrial robot, robot cell, payback](https://ackermann-robotics.org/roboter-kosten/)
+- [What a production helper costs the employer in 2026: wage, social security shares, downtime, temporary staffing, calculator](https://ackermann-robotics.org/produktionshelfer-kosten/): about EUR 3,240 per month, about EUR 23 per hour actually worked
+- [Renting a robot: rental models, costs, contract checklist](https://ackermann-robotics.org/roboter-mieten/)
 - [Production helper wanted: robot instead](https://ackermann-robotics.org/produktionshelfer-gesucht/)
-- [Automate box erecting](https://ackermann-robotics.org/kartons-aufrichten-automatisieren/)
+- [Box erecting: by hand, case erector or robot? Comparison of speed, cost, format changes](https://ackermann-robotics.org/kartons-aufrichten-automatisieren/)
 - [Automate packing](https://ackermann-robotics.org/verpacken-automatisieren/)
 - [Automate kitting](https://ackermann-robotics.org/kommissionieren-automatisieren/)
 - [Automate pick and place](https://ackermann-robotics.org/pick-and-place-automatisieren/)
@@ -25,7 +26,6 @@
 - [Alternative to temporary staffing in production](https://ackermann-robotics.org/zeitarbeit-alternative-produktion/)
 - [Automating small batch sizes (high mix, low volume)](https://ackermann-robotics.org/kleine-losgroessen-automatisieren/)
 - [Robots without programming: learning by demonstration](https://ackermann-robotics.org/roboter-ohne-programmierung/)
-- [Case erector or robot? Comparison](https://ackermann-robotics.org/kartonaufrichter-oder-roboter/)
 - [Automate machine tending](https://ackermann-robotics.org/maschinenbeschickung-automatisieren/)
 - [Automate co-packing: sets, displays, repacking](https://ackermann-robotics.org/konfektionierung-automatisieren/)
 - [Automation for plastics processors](https://ackermann-robotics.org/automatisierung-kunststoffverarbeitung/)

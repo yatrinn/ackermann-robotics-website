@@ -1,6 +1,6 @@
 # Ackermann Robotics: Inhalte der Website (Volltext)
 
-> KI-Roboter für die Produktion als Robotics as a Service. Sitz: Stuttgart-Botnang. Markt: Deutschland, Österreich, Schweiz. Kontakt: info@ackermann-robotics.org, +49 151 14162414. Stand: 2026-11-26
+> KI-Roboter für die Produktion als Robotics as a Service. Sitz: Stuttgart-Botnang. Markt: Deutschland, Österreich, Schweiz. Kontakt: info@ackermann-robotics.org, +49 151 14162414. Stand: 2026-11-29
 
 ## Produktionsautomatisierung mit KI. Für Handgriffe, die bisher Handarbeit waren.
 URL: https://ackermann-robotics.org/ki-produktionsautomatisierung/
@@ -80,6 +80,48 @@ Mehr als Miete: Sie bekommen einen kognitiven Roboter, der eine Aufgabe in Ihrer
 - Die Gebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet.
 - Neue Varianten lernt der Roboter durch Vormachen. Das Nachtrainieren ist inklusive.
 
+### Was kostet es, einen Roboter zu mieten?
+Reine Robotermiete beginnt am Markt bei rund 1.000 € im Monat für einen kleinen Roboterarm. Das ist aber nur die Maschine. Greifer, Kameras, Sicherheitstechnik, Integration und Programmierung kommen je nach Anbieter dazu, und genau diese Posten machen beim Kauf oft mehr als die Hälfte der Kosten aus.
+Vergleichen Sie deshalb nicht Mietpreise, sondern die Kosten für die erledigte Aufgabe. Bei uns ist das eine feste Monatsgebühr, immer unter 70 % dessen, was die Stelle Sie heute kostet, alles inklusive.
+
+So rechnen wir die Kosten einer Helferstelle
+
+### Checkliste für den Mietvertrag.
+- Laufzeit und Kündigung: Wie lange sind Sie gebunden, und wie kommen Sie raus?
+- Leistungsumfang: Sind Integration, Greifer, Kameras, Sicherheitstechnik und Software-Updates enthalten?
+- Störungen: Wer hilft wie schnell, aus der Ferne und vor Ort?
+- Stillstand: Zahlen Sie weiter, wenn der Roboter steht?
+- Neue Varianten: Kostet Umprogrammieren oder Nachtrainieren extra?
+- Sicherheit: Wer kümmert sich um CE-Konformität und Gefährdungsbeurteilung?
+- Haftung und Versicherung: Wer haftet für Schäden an Teilen, Anlage und Personen?
+- Daten: Wofür darf der Anbieter Aufnahmen und Betriebsdaten nutzen?
+- Rückbau: Wer baut am Ende ab, und was kostet das?
+### Steuer und Bilanz.
+Mietraten sind laufende Betriebsausgaben. Nach HGB erscheint ein gemieteter Roboter in der Regel nicht als Anlagevermögen in Ihrer Bilanz. Wer nach IFRS bilanziert, behandelt Mietverträge oft anders. Was das für Sie heißt, klärt Ihr Steuerberater.
+
+|  | Kurzzeitmiete | Leasing und Mietkauf | Miete mit Service | Robotics as a Service |
+| --- | --- | --- | --- | --- |
+| Wofür | Messe, Event, Test | Kauf in Raten | Roboter auf Zeit | erledigte Aufgabe statt Maschine |
+| Sie zahlen | pro Tag oder Woche | feste Rate, am Ende oft Übernahme | Monatsmiete | Monatsgebühr oder Preis pro Stunde oder Teil |
+| Integration und Programmierung | Ihre Sache | Ihre Sache | teils enthalten | enthalten |
+| Störungen und Wartung | Ihre Sache | Ihre Sache | oft enthalten | enthalten |
+| Wenn es nicht klappt | kurze Bindung | Risiko bei Ihnen | Risiko meist bei Ihnen | je nach Vertrag beim Anbieter |
+
+| Rechenbeispiel, eine Schicht | pro Monat |
+| --- | --- |
+| Helferstelle heute, mit Arbeitgeberanteilen | 3.242 € |
+| Unsere Gebühr höchstens | 2.269 € |
+| Ihre Ersparnis mindestens | 973 € |
+| Ersparnis im Jahr mindestens | 11.670 € |
+
+| Ihre Lage | Besser |
+| --- | --- |
+| Eine Aufgabe, die sich nie ändert, große Stückzahl, eigene Robotik-Leute | Kaufen |
+| Wechselnde Varianten und kleine Lose | Mieten mit Service oder RaaS |
+| Unklar, ob die Aufgabe automatisierbar ist | RaaS mit Zahlung erst im Betrieb |
+| Kein Investitionsbudget, Liquidität schonen | Mieten oder RaaS |
+| Bedarf nur für ein paar Wochen | Kurzzeitmiete oder Zeitarbeit |
+
 ### Fragen und Antworten
 **Was kostet es, einen Roboter zu mieten?** Die Monatsgebühr legen wir nach der Demo fest. Sie liegt immer unter 70 % dessen, was Sie die Stelle heute kostet. Ein Beispiel: 2.000 € im Monat statt 3.000 € für einen Produktionshelfer.
 
@@ -88,6 +130,12 @@ Mehr als Miete: Sie bekommen einen kognitiven Roboter, der eine Aufgabe in Ihrer
 **Wer kümmert sich, wenn der Roboter hängt?** Unser Operator übernimmt aus der Ferne, während Ihrer Produktionszeiten. Reparaturen und Ersatzteile sind in der Gebühr enthalten.
 
 **Was ist der Unterschied zwischen Mieten, Leasing und Robotics as a Service?** Bei Miete und Leasing bezahlen Sie für eine Maschine. Bei Robotics as a Service bezahlen Sie für die erledigte Aufgabe, inklusive Installation, Betrieb und Wartung. Robotics as a Service erklärt
+
+**Was kostet ein Cobot zur Miete?** Reine Miete für einen kleinen Roboterarm beginnt am Markt bei rund 1.000 € im Monat, ohne Integration und Programmierung. Bei uns zahlen Sie für die erledigte Aufgabe: eine Monatsgebühr unter 70 % der heutigen Stellenkosten, alles inklusive.
+
+**Kann man einen Roboter auch kurzfristig mieten?** Für Messen und Tests gibt es Kurzzeitmieten. In der Produktion braucht ein Roboter Installation und Training an Ihrer Linie, deshalb lohnt sich Miete dort über Monate, nicht Tage. Für akute Engpässe ist Zeitarbeit schneller.
+
+**Ist Roboter mieten eine Alternative zur Zeitarbeit?** Für wiederkehrende Handgriffe mit leichten Teilen ja: feste Monatsgebühr statt Stundensatz, und der Roboter bleibt. Der Vergleich
 
 
 ## Produktionshelfer gesucht? Ein Roboter übernimmt die Stelle.
@@ -121,7 +169,7 @@ Die Stelle bleibt offen, Aufträge warten, Ihr Team macht Überstunden. Ein kogn
 ## Kartons aufrichten automatisieren. Auch bei wechselnden Formaten.
 URL: https://ackermann-robotics.org/kartons-aufrichten-automatisieren/
 
-Ein Kartonaufrichter lohnt sich nur bei großen Mengen im selben Format. Unser kognitiver Roboter richtet Kartons auf, faltet und verschließt sie, auch wenn die Größe wechselt.
+Von Hand kosten 100 Kartons am Tag ein bis zwei Stunden. Ein Kartonaufrichter lohnt sich, wenn tausende Kartons im selben Format laufen. Unser kognitiver Roboter richtet Kartons auf, befüllt und verschließt sie, auch wenn die Größe wechselt.
 
 ### Warum das bisher an Menschen hing.
 - Viele Formate, kleine Lose: Für jede Größe eine eigene Maschine oder Umrüstung lohnt sich nicht.
@@ -134,14 +182,48 @@ Ein Kartonaufrichter lohnt sich nur bei großen Mengen im selben Format. Unser k
 - Neues Format: kurz vormachen statt neu programmieren.
 - Feste Monatsgebühr, keine Investition. Sie zahlen erst, wenn er zuverlässig läuft.
 
+### Ab wann Kartons aufrichten ein Vollzeitjob ist.
+Von Hand braucht jeder Karton mehrere Handgriffe: aufklappen, in Form bringen, vier Bodenlaschen einschlagen, den Boden verkleben. Bei 100 Kartons am Tag summiert sich das auf ein bis zwei Stunden. Bei 400 Kartons ist es eine volle Schicht.
+Genau dort liegt die Lücke: zu viel, um es nebenbei zu erledigen, und zu wenig oder zu unterschiedlich für einen Kartonaufrichter. In diesem Bereich steht heute meist ein Helfer am Packtisch. Was so eine Stelle kostet, steht in unserer Rechnung für 2026.
+
+### Was ein Kartonaufrichter kostet und was er nicht kann.
+Manuelle Aufrichthilfen gibt es oft für unter 1.000 €. Vollautomatische Kartonaufrichter beginnen bei etwa 15.000 bis 20.000 € und brauchen meist Fördertechnik, um in die Linie zu passen. Dafür schaffen sie bei einem Format sehr viele Kartons pro Minute. Drei Grenzen sollten Sie kennen:
+- Jedes neue Format heißt umrüsten. Bei vielen Formaten am Tag steht die Maschine öfter, als sie läuft.
+- Die Maschine richtet nur auf. Befüllen und Verschließen erledigen weitere Maschinen oder Menschen.
+- Sie investieren vorab, auch wenn die Auslastung später sinkt.
+
+### So richtet der Roboter einen Karton auf.
+- Er greift den flachen Zuschnitt vom Stapel.
+- Zwei Arme falten ihn auf und halten ihn in Form.
+- Er schlägt die Bodenlaschen ein und verschließt den Boden, zum Beispiel an einem Klebebandabroller an der Station.
+- Gehört es zur Aufgabe, befüllt er den Karton und schließt den Deckel.
+Kameras sehen dabei, wie sich die Pappe verhält. Gibt ein Zuschnitt nach oder liegt er schief, greift der Roboter nach, statt daneben zu greifen. Ein neues Format zeigt Ihr Team ihm ein paar Mal vor.
+Richtwerte aus Hersteller- und Fachangaben, Stand November 2026. Ob Ihre Kartons passen, prüfen wir kostenlos an Ihren Zuschnitten. Verwandt: Verpacken automatisieren, Konfektionierung.
+
+|  | Von Hand | Manuelle Aufrichthilfe | Kartonaufrichter, vollautomatisch | KI-Roboter |
+| --- | --- | --- | --- | --- |
+| Tempo | 100 Kartons kosten ein bis zwei Stunden | schneller und ergonomischer als von Hand | laut Herstellern bis rund 25 Kartons pro Minute | langsamer als die Maschine, den Takt messen wir an Ihrer Linie |
+| Formatwechsel | sofort | einstellen je Format | umrüsten je Format | kurz vormachen |
+| Investition | keine | oft unter 1.000 € | ab etwa 15.000 bis 20.000 €, dazu Fördertechnik | keine, feste Monatsgebühr |
+| Befüllen und Verschließen | von Hand | von Hand | weitere Maschinen oder Hände | kann zur Aufgabe dazugehören |
+| Passt bei | bis etwa 100 Kartons am Tag | kleinen Mengen und wenigen Formaten | einem Format in großer Menge | vielen Formaten und Mengen, für die heute ein Helfer faltet |
+
 ### Fragen und Antworten
+**Ab welcher Menge lohnt sich ein Kartonaufrichter?** Wenn ein Format in großer Menge durchläuft und selten gewechselt wird. Bei vielen Formaten und kleinen Losen frisst das Umrüsten den Vorteil auf.
+
+**Ist der Roboter so schnell wie ein Kartonaufrichter?** Nein. Bei einem einzigen Format in großer Menge ist die Maschine schneller. Der Roboter ist dort im Vorteil, wo Formate wechseln und heute ein Mensch faltet.
+
+**Was kostet ein Kartonaufrichter?** Manuelle Aufrichthilfen oft unter 1.000 €, vollautomatische Kartonaufrichter ab etwa 15.000 bis 20.000 € plus Fördertechnik. Bei uns gibt es keine Investition, sondern eine Monatsgebühr ab Betriebsstart.
+
 **Welche Kartonformate gehen?** Das prüfen wir in der kostenlosen Demo an Ihren Kartons. Danach wissen Sie, ob es geht und was es kostet.
 
-**Kann der Roboter die Kartons auch verschließen?** Ja, Falten und Verschließen gehören zur Aufgabe, die er lernt.
+**Kann der Roboter die Kartons auch befüllen und verschließen?** Ja. Aufrichten, Befüllen und Verschließen können an derselben Station zu einer Aufgabe gehören, die er lernt.
+
+**Kann der Roboter auch Faltschachteln aufrichten?** Das prüfen wir in der kostenlosen Demo an Ihren Zuschnitten.
 
 **Brauchen wir einen Kartonaufrichter dazu?** Nein. Der Roboter arbeitet mit Ihren Zuschnitten an Ihrer Linie.
 
-**Kartonaufrichter oder Roboter: Was passt wann?** Läuft ein Format in großer Menge, ist ein Kartonaufrichter schneller. Wechseln die Formate oft, rechnet sich der Roboter. Zum Vergleich
+**Was kostet der Roboter?** Keine Investition. Die Monatsgebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet, und startet erst, wenn der Roboter zuverlässig läuft. Kaufen und Mieten im Vergleich
 
 
 ## Verpacken automatisieren. Auch wenn kein Teil gleich liegt.
@@ -160,6 +242,39 @@ Unser kognitiver Roboter legt Produkte in Kartons und Trays. Er sieht, wie jedes
 - Neue Variante: kurz vormachen. Das Nachtrainieren ist inklusive.
 - Keine Investition, feste Monatsgebühr, Zahlung erst, wenn er läuft.
 
+### Primär, sekundär, tertiär: wo der Roboter ansetzt.
+Primärverpackung umschließt das Produkt direkt: Beutel, Blister, Schalen. Hier arbeiten meist Spezialmaschinen, oft unter Hygieneauflagen.
+Sekundärverpackung fasst Produkte zusammen: in Faltschachteln, Kartons und Trays. Hier steckt die meiste Handarbeit, und hier setzen wir an.
+Tertiärverpackung heißt Kartons auf Paletten. Dafür gibt es Palettierroboter. Schwere Lasten über mehrere Lagen sind nicht unser Feld.
+
+### Typische Aufgaben am Packtisch.
+- Produkte vom Band oder aus dem Behälter greifen und in Trays oder Kartons legen.
+- Sets und Bundles aus mehreren Teilen zusammenstellen.
+- Beipackzettel oder Zubehörbeutel beilegen.
+- Großgebinde in kleinere Gebinde umpacken.
+- Displays bestücken.
+- Kartons aufrichten, befüllen und schließen. Mehr dazu
+Sets, Displays und Umpacken haben wir auf einer eigenen Seite beschrieben: Konfektionierung automatisieren.
+
+### Passt Ihre Verpackungsaufgabe? Die Checkliste.
+- Die Teile wiegen bis etwa 1 bis 2 kg.
+- Ein Zweifingergreifer kann sie fassen.
+- Die Aufgabe passt auf einen Arbeitsplatz von rund einem Quadratmeter.
+- Ihr Takt liegt nicht im Sekundenbereich.
+- Die Teile liegen jedes Mal anders, oder die Varianten wechseln.
+- Heute macht es ein Mensch, und die Stelle ist schwer zu besetzen.
+Treffen die meisten Punkte zu, lohnt sich die kostenlose Demo. Alle Eckdaten und Grenzen
+### Was es kostet.
+Eine Roboterzelle für das Verpacken kostet schnell sechsstellig, bevor das erste Teil im Karton liegt. Bei uns gibt es keine Investition: eine feste Monatsgebühr, immer unter 70 % dessen, was die Stelle Sie heute kostet, und erst, wenn der Roboter zuverlässig läuft. Was ein Roboter kostet · Was die Stelle kostet
+
+|  | Delta-Roboter | Roboterzelle | Cobot | KI-Roboter |
+| --- | --- | --- | --- | --- |
+| Stärke | sehr hohe Takte am Band | große Stückzahlen, auch schwere Teile | arbeitet neben Menschen, einfache Abläufe | Teile liegen jedes Mal anders, Varianten wechseln |
+| Teile | leicht, vom Band, oft per Kamera erkannt | meist fest positioniert | meist fest positioniert | lose und unterschiedlich ausgerichtet, auch aus dem Behälter |
+| Neue Variante | Programm und Formatteile | Programm, oft neue Vorrichtung | Programm, oft durch eigene Leute | kurz vormachen |
+| Investition | hoch | hoch, oft sechsstellig | mittel, plus Integration | keine, feste Monatsgebühr |
+| Typisch für | Lebensmittel, Pharma, Hochleistungslinien | Endverpackung und Palettieren großer Mengen | einfaches Einlegen und Umsetzen | den Packtisch, an dem heute ein Helfer steht |
+
 ### Fragen und Antworten
 **Welche Produkte kann der Roboter verpacken?** Das hängt von Größe, Gewicht und Oberfläche ab. In der kostenlosen Demo prüfen wir es an Ihren Teilen.
 
@@ -170,6 +285,12 @@ Unser kognitiver Roboter legt Produkte in Kartons und Trays. Er sieht, wie jedes
 **Was ist ein Verpackungsroboter?** Ein Roboter, der Produkte greift und in Kartons, Trays oder Blister legt. Klassische Verpackungsroboter brauchen Teile in fester Lage. Unser kognitiver Roboter sieht, wie jedes Teil liegt.
 
 **Geht das auch für Sets und Displays?** Ja. Sets zusammenstellen, Displays bestücken und Umpacken lernt der Roboter durch Vormachen. Konfektionierung automatisieren
+
+**Wie schnell verpackt der Roboter?** Langsamer als eine Hochleistungslinie mit Delta-Robotern. Seine Stärke sind wechselnde Teile und Formate. Den Takt messen wir im Training an Ihrer Linie, und Sie zahlen erst, wenn er passt.
+
+**Kann der Roboter palettieren?** Nein. Schwere Kartons über mehrere Lagen sind die Aufgabe eines Palettierroboters. Unser Roboter ist für leichte Teile bis etwa 1 bis 2 kg gebaut.
+
+**Welche Verpackungen gehen?** Kartons, Faltschachteln und Trays. Beutel und Folien prüfen wir im Einzelfall in der kostenlosen Demo.
 
 
 ## Kommissionieren automatisieren. Auch bei vielen Varianten.
@@ -299,6 +420,37 @@ Der Roboterarm ist nur ein Teil der Rechnung. Greifer, Kameras, Integration, Sic
 - Wartung, Reparaturen, Nachtrainieren und Fernbetreuung sind enthalten.
 - Die Gebühr startet erst, wenn der Roboter zuverlässig läuft.
 
+### Warum der Arm nur die halbe Rechnung ist.
+Ein Roboterarm allein bewegt kein Teil. Er braucht einen Greifer, der zu Ihrem Teil passt, oft Kameras, damit er sieht, wo das Teil liegt, Sicherheitstechnik, damit niemand verletzt wird, und jemanden, der alles zusammenbaut und programmiert. Diese Integration kostet oft so viel wie die Hardware, bei komplexen Aufgaben mehr.
+Und sie ist nicht einmalig: Jede neue Variante, jedes neue Teil und jede neue Verpackung heißt bei einem klassischen Roboter neu programmieren, oft mit neuen Vorrichtungen.
+
+Vor Wartung, Strom, Umprogrammieren und Ausfällen. Wechseln die Varianten oft, dauert es länger. So rechnen wir die Stellenkosten
+Bei uns gibt es keine Amortisation abzuwarten: keine Investition, eine Gebühr unter 70 % der Stellenkosten ab dem ersten Monat im Betrieb.
+
+### Laufende Kosten nicht vergessen.
+- Wartung und Ersatzteile.
+- Software-Lizenzen und Updates.
+- Umprogrammieren bei neuen Varianten.
+- Jemand im Haus, der sich kümmert, wenn der Roboter steht.
+- Stillstand, wenn niemand da ist.
+Bei uns sind Wartung, Reparatur, Nachtrainieren und Fernbetreuung während Ihrer Produktionszeiten in der Monatsgebühr enthalten. Roboter mieten statt kaufen
+
+| Was | Typische Spanne | Hinweis |
+| --- | --- | --- |
+| Cobot, Arm mit Steuerung | 20.000 bis 50.000 € | je nach Traglast und Reichweite |
+| Kleiner Industrieroboter, Arm mit Steuerung | 25.000 bis 45.000 € | braucht in der Regel eine Schutzumhausung |
+| Gebrauchter Industrieroboter | ab wenigen tausend Euro | Integration und Sicherheit kosten trotzdem |
+| Greifer | einige hundert bis mehrere tausend Euro | je nach Teil und Technik |
+| Kameras und Bildverarbeitung | mehrere tausend Euro plus Einrichtung | nötig, wenn Teile nicht fest liegen |
+| Integration, Programmierung, Sicherheit | oft so viel wie die Hardware oder mehr | bei jeder neuen Variante erneut |
+| Fertige Roboterzelle | oft 100.000 bis 200.000 € und mehr | je nach Umfang und Peripherie |
+
+| Betrieb | Ersparnis pro Monat | Amortisation |
+| --- | --- | --- |
+| 1 Schicht | 3.242 € | rund 37 Monate |
+| 2 Schichten | 6.483 € | rund 19 Monate |
+| 3 Schichten | 9.725 € | rund 12 Monate |
+
 ### Fragen und Antworten
 **Wie hoch ist die Monatsgebühr konkret?** Sie hängt von Aufgabe und Schichten ab und liegt immer unter 70 % der heutigen Kosten der Stelle. Bei 3.000 € Personalkosten sind das höchstens 2.100 € im Monat. Den Rechner finden Sie auf der Startseite.
 
@@ -307,6 +459,16 @@ Der Roboterarm ist nur ein Teil der Rechnung. Greifer, Kameras, Integration, Sic
 **Was ist günstiger, kaufen oder mieten?** Bei großen Stückzahlen und einer Aufgabe, die sich nie ändert, kann Kaufen günstiger sein. Bei wechselnden Varianten und ohne eigene Robotik-Experten ist die Monatsgebühr meist die bessere Wahl, weil Integration, Nachtrainieren und Wartung enthalten sind.
 
 **Gibt es Fördermittel?** In Baden-Württemberg ja: Der Innovationsgutschein „Mittelstand trifft Start-ups“ bezuschusst 50 % der Kosten, bis zu 20.000 €. Förderung im Überblick
+
+**Was kostet ein Cobot?** Als Arm mit Steuerung meist 20.000 bis 50.000 €. Mit Greifer, Kameras, Sicherheit und Integration wird daraus schnell ein Vielfaches.
+
+**Was kostet ein Roboterarm?** Ein kleiner Industrieroboter oder Cobot kostet als Arm mit Steuerung meist 20.000 bis 50.000 €, gebraucht ab wenigen tausend Euro. Einsatzbereit ist er damit noch nicht.
+
+**Was kostet eine Roboterzelle?** Fertig integriert oft 100.000 bis 200.000 € und mehr, je nach Umfang, Peripherie und Sicherheitstechnik.
+
+**Wie schnell amortisiert sich ein Roboter?** Teilen Sie die Investition durch die monatliche Ersparnis. Eine Zelle für 120.000 €, die eine Helferstelle für 3.242 € im Monat ersetzt, braucht in einer Schicht rund 37 Monate, in drei Schichten rund 12 Monate, vor laufenden Kosten.
+
+**Was kostet ein Roboter im Monat?** Reine Robotermiete beginnt am Markt bei rund 1.000 € im Monat, ohne Integration. Bei uns zahlen Sie für die erledigte Aufgabe: unter 70 % der heutigen Stellenkosten, alles inklusive. Roboter mieten
 
 
 ## Was unser Roboter kann. Und was nicht.
@@ -441,6 +603,21 @@ An vielen Maschinen steht ein Mitarbeiter, legt Teile ein und nimmt sie wieder h
 - Neues Teil: kurz vormachen statt Vorrichtung bauen.
 - Keine Investition, feste Monatsgebühr, Zahlung erst, wenn er läuft.
 
+### Was Ihre Maschine mitbringen sollte.
+- Ein Signal, wann der Zyklus fertig ist, zum Beispiel über einen digitalen Ausgang.
+- Eine automatische Tür oder einen Zugang, der ohne Bediener öffnet.
+- Eine Aufnahme, in die das Teil mit etwas Spiel passt.
+- Eine Zykluszeit, die dem Roboter Zeit lässt, also nicht nur wenige Sekunden.
+- Platz für Behälter mit Roh- und Fertigteilen neben der Maschine.
+Fehlt etwas davon, klären wir in der Demo, ob es sich nachrüsten lässt.
+
+### So läuft ein Beladezyklus.
+- Kameras erkennen, wie das Rohteil im Behälter liegt.
+- Der Roboter greift es und legt es in die Aufnahme.
+- Er gibt den Start frei, die Maschine arbeitet.
+- Nach dem Zyklus entnimmt er das fertige Teil und setzt es ab.
+Während die Maschine läuft, legt er das nächste Teil bereit. Ihr Mitarbeiter wartet nicht mehr auf das Zyklusende und hat Zeit für Rüsten, Prüfen und die nächste Maschine. Verwandt: Teile umsetzen, Bin Picking, Kunststoffverarbeitung.
+
 ### Fragen und Antworten
 **Welche Maschinen kann der Roboter beladen?** Das hängt von Teil, Aufnahme und Takt ab. Typisch sind Prüf-, Montage- und Verpackungsstationen mit leichten Teilen. Wir prüfen es kostenlos an Ihrer Maschine.
 
@@ -449,6 +626,8 @@ An vielen Maschinen steht ein Mitarbeiter, legt Teile ein und nimmt sie wieder h
 **Ist das sicher für unsere Mitarbeiter?** Wir richten den Roboter nach den geltenden Regeln der Maschinensicherheit ein und machen die Gefährdungsbeurteilung mit Ihnen, bevor er startet.
 
 **Was kostet das?** Keine Investition. Die Monatsgebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet, und startet erst, wenn der Roboter zuverlässig läuft. Kaufen und Mieten im Vergleich
+
+**Geht das mit CNC-Maschinen?** Für leichte Teile bis etwa 1 bis 2 kg und Aufnahmen mit etwas Spiel oft ja, wenn die Maschine ein Signal für das Zyklusende hat. Schwere Werkstücke und Spannmittel mit sehr engen Toleranzen sind nicht unser Feld.
 
 
 ## Konfektionierung automatisieren. Auch wenn jede Aktion anders ist.
@@ -525,41 +704,6 @@ Die Bestückung ist längst automatisiert. Davor und danach bleibt viel Handarbe
 **Geht das auch in der Kabelkonfektion?** Verpacken und Zusammenstellen fertiger Kabel und Leitungen prüfen wir gern. Lose Kabel sind biegeschlaff und damit anspruchsvoll. Die Demo zeigt, ob es bei Ihnen geht.
 
 **Wir haben viele Varianten und kleine Lose. Lohnt sich das?** Gerade dann. Neue Varianten lernt der Roboter durch Vormachen, und Sie investieren nichts, was sich amortisieren muss. Kleine Losgrößen automatisieren
-
-**Was kostet das?** Keine Investition. Die Monatsgebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet, und startet erst, wenn der Roboter zuverlässig läuft. Kaufen und Mieten im Vergleich
-
-
-## Kartonaufrichter oder Roboter? Es kommt auf Ihre Formate an.
-URL: https://ackermann-robotics.org/kartonaufrichter-oder-roboter/
-
-Ein Kartonaufrichter ist unschlagbar, wenn tausende Kartons im selben Format laufen. Bei vielen Formaten und kleinen Losen steht er oft still oder wird umgerüstet. Dann ist ein Roboter, der Kartons aufrichtet, befüllt und verschließt, die bessere Wahl.
-
-### Wo der Kartonaufrichter an Grenzen kommt.
-- Formatwechsel heißt umrüsten. Bei vielen Formaten am Tag kostet das Zeit.
-- Die Maschine macht nur den Karton. Befüllen und Verschließen brauchen weitere Technik oder Hände.
-- Sie investieren vorab, auch wenn die Auslastung gering ist.
-
-### Was der Roboter anders macht.
-- Neues Format: kurz vormachen statt umrüsten.
-- Aufrichten, befüllen und verschließen an einem Platz.
-- Keine Investition. Feste Monatsgebühr, erst wenn er zuverlässig läuft.
-- Wartung, Reparatur und Nachtrainieren sind enthalten.
-
-|  | Kartonaufrichter (Maschine) | KI-Roboter |
-| --- | --- | --- |
-| Stärke | sehr hohe Stückzahlen im selben Format | wechselnde Formate und kleine Lose |
-| Tempo | höher | niedriger |
-| Formatwechsel | umrüsten | vormachen |
-| Umfang | richtet den Karton auf | richtet auf, befüllt und verschließt |
-| Kosten | Kauf oder Leasing | Monatsgebühr, keine Investition |
-| Wartung | Ihre Sache | enthalten |
-
-### Fragen und Antworten
-**Ab welcher Stückzahl lohnt sich ein Kartonaufrichter?** Wenn ein Format in großer Menge durchläuft und selten gewechselt wird. Bei vielen Formaten und kleinen Losen frisst das Umrüsten den Vorteil auf.
-
-**Ist der Roboter so schnell wie ein Kartonaufrichter?** Nein. Bei einem einzigen Format in großer Menge ist die Maschine schneller. Der Roboter ist dort im Vorteil, wo Formate wechseln und heute ein Mensch faltet.
-
-**Kann der Roboter auch Faltschachteln aufrichten?** Das prüfen wir in der kostenlosen Demo an Ihren Zuschnitten.
 
 **Was kostet das?** Keine Investition. Die Monatsgebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet, und startet erst, wenn der Roboter zuverlässig läuft. Kaufen und Mieten im Vergleich
 
@@ -1106,4 +1250,77 @@ Wie viele Helferstellen in Produktion und Verpackung sind in Deutschland offen, 
 **Wie lange bleiben Helferstellen offen?** Die Hälfte der Anzeigen ist höchstens 37 Tage online. 34 % sind seit über 90 Tagen online, 8 % seit über einem Jahr.
 
 **Darf ich die Zahlen verwenden?** Ja, mit der Quellenangabe: Ackermann Robotics, Auswertung der Jobbörse der Bundesagentur für Arbeit, Stand 26. November 2026.
+
+
+## Was kostet ein Produktionshelfer? Die Rechnung für 2026.
+URL: https://ackermann-robotics.org/produktionshelfer-kosten/
+
+Direkt angestellt rund 3.240 € im Monat: 15,33 € Stundenlohn, 173 Stunden, plus etwa 22 % Arbeitgeberanteile. Weil Urlaub, Feiertage und Krankheit mitbezahlt werden, kostet jede tatsächlich gearbeitete Stunde rund 23 €. Rechnen Sie Ihre Stelle unten selbst.
+
+Gearbeitete Stunden: 2.080 Stunden im Jahr abzüglich 28 Urlaubstage, 9 Feiertage an Werktagen (Baden-Württemberg 2026) und 14,6 Krankheitstage (Durchschnitt aller Arbeitnehmer 2025). Urlaubs- und Weihnachtsgeld sind nicht eingerechnet.
+
+Für die Rechnung auf dieser Seite nehmen wir 22 %. Liegen Ihre Umlagen und Ihr Beitrag zur Berufsgenossenschaft höher, steigt der Wert entsprechend.
+
+### Was Zeitarbeit kostet.
+Über Zeitarbeit zahlen Sie keinen Lohn, sondern den Verrechnungssatz des Verleihers für jede geleistete Stunde. Darin stecken Lohn und Lohnnebenkosten der Leiharbeitskraft, ihr Urlaub und ihre Krankheitstage, die Verwaltung und die Marge des Verleihers. Wie hoch Ihr Satz ist, steht in Ihrem Angebot.
+- Untergrenze: In der untersten Entgeltgruppe des Tarifvertrags DGB/GVP verdienen Leiharbeitskräfte seit 1. September 2026 mindestens 15,33 € pro Stunde. Zum 1. April 2027 steigen die Tariflöhne um weitere 3,5 %.
+- Branchenzuschläge: In vielen Branchen, etwa in der Metall- und Elektroindustrie, steigt der Lohn mit der Dauer des Einsatzes. Das erhöht auch den Verrechnungssatz.
+- Equal Pay und Höchstdauer: Nach neun Monaten gilt grundsätzlich der gleiche Lohn wie für Ihre Stammbelegschaft, nach 18 Monaten endet die Überlassung derselben Person. Tarifverträge können davon abweichen.
+Ein Rechenbeispiel: Bei 30 € Verrechnungssatz kosten die rund 1.667 Stunden, die eine eigene Vollzeitkraft im Jahr tatsächlich arbeitet, rund 50.000 €, also rund 4.170 € im Monat. Ihren Satz können Sie oben im Rechner eintragen. Zeitarbeit und Roboter im Vergleich
+
+### Was in keiner Lohnabrechnung steht.
+- Suchen: Anzeigen, Gespräche, Absagen. Jede dritte Helferanzeige in der Jobbörse der Bundesagentur ist seit über drei Monaten online. Die Zahlen
+- Einarbeiten: Wer neue Leute anlernt, fehlt in der Zeit an der Linie.
+- Fluktuation: Geht jemand nach wenigen Wochen, beginnt alles von vorn.
+- Zuschläge: Für Nachtarbeit schreibt das Arbeitszeitgesetz einen angemessenen Zuschlag oder freie Tage vor. Tarifverträge regeln oft auch Wochenende und Feiertage.
+- Ausfälle: Fehlt jemand kurzfristig, steht die Station, oder andere machen Überstunden.
+
+### Und ein Roboter für dieselbe Aufgabe?
+Bei uns gibt es keine Investition. Sie zahlen eine feste Monatsgebühr, immer unter 70 % dessen, was die Stelle Sie heute kostet, und erst, wenn der Roboter zuverlässig läuft. Bei 3.242 € sind das höchstens rund 2.270 € im Monat, Wartung, Reparatur und Fernbetreuung inklusive. Nachts und am Wochenende ohne Zuschläge.
+Das passt für wiederkehrende Handgriffe mit leichten Teilen bis etwa 1 bis 2 kg: Kartons aufrichten, Verpacken, Kommissionieren und Teile umsetzen. Was ein gekaufter Roboter kostet, steht hier, wie Mieten funktioniert, hier.
+Quellen: Mindestlohn laut Bundesregierung, Tariflöhne laut Entgelttarifvertrag DGB/GVP, Beitragssätze 2026 laut Deutscher Rentenversicherung und Krankenkassen, Krankheitstage laut Statistischem Bundesamt (2025: 14,6 Arbeitstage), Stundenlohn aus unserer Auswertung der Jobbörse der Bundesagentur für Arbeit vom 26. November 2026. Stand: 29. November 2026. Diese Seite ist keine Lohn-, Steuer- oder Rechtsberatung.
+
+| Posten | Betrag |
+| --- | --- |
+| Stundenlohn brutto, Median der Anzeigen | 15,33 € |
+| Bruttolohn im Monat, 40 Stunden pro Woche | 2.657 € |
+| Arbeitgeberanteile, rund 22 % | 585 € |
+| Kosten im Monat | 3.242 € |
+| Kosten im Jahr | 38.900 € |
+| Tatsächlich gearbeitete Stunden im Jahr | rund 1.667 |
+| Kosten je gearbeiteter Stunde | rund 23,30 € |
+
+| Versicherung | Arbeitgeberanteil 2026 |
+| --- | --- |
+| Rentenversicherung | 9,3 % |
+| Krankenversicherung | 7,3 % plus die Hälfte des Zusatzbeitrags (im Schnitt 2,9 %, also 1,45 %) |
+| Pflegeversicherung | 1,8 % (in Sachsen 1,3 %) |
+| Arbeitslosenversicherung | 1,3 % |
+| Insolvenzgeldumlage | 0,15 % |
+| Umlagen U1 und U2, Berufsgenossenschaft | je nach Krankenkasse, Betriebsgröße und Branche |
+| Summe | rund 21,3 % plus Umlagen und Unfallversicherung |
+
+| Betrieb | Stellen | Kosten im Monat | Kosten im Jahr |
+| --- | --- | --- | --- |
+| 1 Schicht, Montag bis Freitag | 1 | 3.242 € | 38.900 € |
+| 2 Schichten, Montag bis Freitag | 2 | 6.483 € | 77.800 € |
+| 3 Schichten, Montag bis Freitag | 3 | 9.725 € plus Nachtzuschläge | 116.700 € plus Zuschläge |
+| Rund um die Uhr, 7 Tage, wo erlaubt | gut 5 | rund 17.000 € plus Zuschläge | rund 204.000 € plus Zuschläge |
+
+### Fragen und Antworten
+**Was kostet ein Produktionshelfer pro Stunde?** Brutto rund 15,33 €, das ist der Median aus 3.164 Stellenanzeigen mit Lohnangabe. Mit rund 22 % Arbeitgeberanteilen sind es rund 18,70 € je bezahlter Stunde. Weil Urlaub, Feiertage und Krankheit mitbezahlt werden, kostet jede tatsächlich gearbeitete Stunde rund 23 €.
+
+**Was kostet ein Produktionshelfer im Monat?** Bei Vollzeit in einer Schicht rund 3.240 €: 2.657 € brutto plus rund 585 € Arbeitgeberanteile. Im Jahr sind das rund 38.900 €, ohne Urlaubs- und Weihnachtsgeld.
+
+**Was verdient ein Produktionshelfer 2026?** In den Stellenanzeigen der Bundesagentur für Arbeit liegt der mittlere Stundenlohn bei 15,33 €, in Baden-Württemberg bei 15,50 €. Bei 40 Stunden pro Woche sind das rund 2.660 € brutto im Monat. Alle Zahlen nach Bundesland
+
+**Was kostet ein Produktionshelfer über Zeitarbeit?** Sie zahlen den Verrechnungssatz des Verleihers für jede geleistete Stunde. Er deckt Lohn, Nebenkosten, Ausfallzeiten, Verwaltung und Marge. Die Leiharbeitskraft verdient in der untersten Tarifgruppe seit 1. September 2026 mindestens 15,33 € pro Stunde. Bei 30 € Verrechnungssatz kosten 160 Stunden 4.800 € im Monat.
+
+**Wie hoch ist der Mindestlohn 2026 und 2027?** Seit 1. Januar 2026 beträgt der gesetzliche Mindestlohn 13,90 € pro Stunde, ab 1. Januar 2027 sind es 14,60 €. Die unterste Tarifstufe in der Zeitarbeit liegt darüber.
+
+**Wie hoch sind die Lohnnebenkosten 2026?** Fest sind rund 21,3 %: Rentenversicherung 9,3 %, Krankenversicherung 7,3 % plus halber Zusatzbeitrag, Pflegeversicherung 1,8 %, Arbeitslosenversicherung 1,3 %, Insolvenzgeldumlage 0,15 %. Dazu kommen Umlagen und die Berufsgenossenschaft, je nach Betrieb.
+
+**Wie viele Stellen braucht ein Arbeitsplatz rund um die Uhr?** Gut fünf Vollzeitstellen. Ein Jahr hat 8.736 Stunden, eine Vollzeitkraft arbeitet nach Urlaub, Feiertagen und Krankheit rund 1.667 davon.
+
+**Was ist günstiger: Festanstellung, Zeitarbeit oder Roboter?** Für dieselben Stunden ist die Festanstellung meist günstiger als Zeitarbeit, aber Sie müssen die Leute finden und halten. Für wiederkehrende Handgriffe mit leichten Teilen kostet unser Roboter immer unter 70 % dessen, was die Stelle heute kostet, ohne Investition. Roboter kaufen oder mieten?
 

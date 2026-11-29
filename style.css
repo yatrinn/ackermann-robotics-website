@@ -303,3 +303,18 @@ footer a.xg:hover{color:#026466}
 .faq-more{margin-top:22px;font-size:17px}
 .faq-more a{font-weight:700}
 @media(max-width:700px){.dt{font-size:15px;min-width:520px}.dt th,.dt td{padding:10px 12px}.dt thead th{font-size:11px}}
+
+/* long-form content */
+.prose{max-width:780px}
+.prose h2{margin-bottom:18px}
+.prose h3{font-size:22px;line-height:1.25;margin:30px 0 10px}
+.prose p{font-size:19px;line-height:1.6;color:#2b2d31;margin:0 0 16px}
+.prose ul,.prose ol{margin:0 0 18px;padding-left:1.25em}
+.prose li{font-size:19px;line-height:1.55;color:#2b2d31;margin:8px 0;padding-left:4px}
+.prose a{text-underline-offset:3px}
+.prose p.src,.sec-head p.src{font-size:15px;color:var(--muted);line-height:1.5}
+.dt-wrap+.prose{margin-top:18px}
+.dt.plain td:last-child{font-weight:400}
+.dt.plain thead th:last-child{background:var(--soft);color:var(--muted)}
+.band .note a{color:#fff}
+@media(max-width:700px){.prose p,.prose li{font-size:17px}}

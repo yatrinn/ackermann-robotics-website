@@ -164,6 +164,8 @@ PAGES = [
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages_extra
 pages_extra.extend(PAGES, VS, CARD, DT)
+import pages_longform
+pages_longform.apply(PAGES, VS, CARD, DT)
 from datetime import date
 TODAY = str(date.today())
 strip = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t)).replace('\u00ad', '')).strip()
@@ -190,14 +192,15 @@ def page(p):
                     "areaServed":[{"@type":"City","name":c} for c in p['area']] + [{"@type":"Country","name":n} for n in ('Deutschland','Österreich','Schweiz')]})
     ld = json.dumps(lds, ensure_ascii=False, separators=(',',':'))
     li = lambda xs: ''.join(f'<li>{x}</li>' for x in xs)
-    others = ''.join(f'<a href="/{o["slug"]}/">{o["nav"]}</a>' for o in PAGES if o is not p)
+    navs = {o['slug']: o['nav'] for o in PAGES}
+    others = ''.join(f'<a href="/{r}/">{navs[r]}</a>' for r in p.get('related', []) if r in navs) if p.get('related') else ''.join(f'<a href="/{o["slug"]}/">{o["nav"]}</a>' for o in PAGES if o is not p)
     det = lambda qs: ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in qs)
     if p.get('groups'):
         faq_html = ''.join('<section' + (' class="soft"' if i % 2 == 0 else '') + f'><div class="wrap faq"><h2>{h}</h2><div>{det(qs)}</div></div></section>\n' for i, (h, qs) in enumerate(p['groups']))
         two = ''
     else:
         faq_html = f'<section class="soft"><div class="wrap faq">\n  <h2>Häufige Fragen.</h2>\n  <div>{det(p["faq"])}</div>\n</div></section>'
-        two = ('<section class="soft"><div class="wrap lp-two">\n'
+        two = '' if p.get('two') is False else ('<section class="soft"><div class="wrap lp-two">\n'
                f'  <div><h2>{p["problem"][0]}</h2><ul class="lp-list minus">{li(p["problem"][1])}</ul></div>\n'
                f'  <div><h2>{p["solution"][0]}</h2><ul class="lp-list plus">{li(p["solution"][1])}</ul></div>\n</div></section>')
     steps = '' if (p.get('groups') or p.get('steps') is False) else STEPS
@@ -249,7 +252,7 @@ def page(p):
 
 {CONTACT}
 
-<section class="lp-more"><div class="wrap"><b>Mehr dazu:</b> <a href="/">Startseite mit Rechenbeispiel</a>{others}</div></section>
+<section class="lp-more"><div class="wrap"><b>Passend dazu:</b> {others}<a href="/">Startseite mit Rechenbeispiel</a></div></section>
 </main>
 <div class="mbar" id="mbar"><a class="btn alt" href="tel:+4915114162414">Anrufen</a><a class="btn" href="#kontakt">Demo buchen</a></div>
 <script>(function(){{var b=document.getElementById("mbar"),h=document.querySelector(".hero"),c=document.querySelector("#kontakt");if(!("IntersectionObserver"in window)||!b)return;var hv=true,cv=false;function u(){{b.classList.toggle("on",!hv&&!cv)}}new IntersectionObserver(function(e){{hv=e[0].isIntersecting;u()}}).observe(h);new IntersectionObserver(function(e){{cv=e[0].isIntersecting;u()}}).observe(c);}})();</script>
@@ -278,10 +281,14 @@ L = ['# Ackermann Robotics: Inhalte der Website (Volltext)', '',
      '> KI-Roboter für die Produktion als Robotics as a Service. Sitz: Stuttgart-Botnang. Markt: Deutschland, Österreich, Schweiz. Kontakt: info@ackermann-robotics.org, +49 151 14162414. Stand: ' + TODAY, '']
 for p in PAGES:
     L += [f'## {strip(p["h1"])}', f'URL: {BASE}/{p["slug"]}/', '', strip(p['lead']), '']
-    if not p.get('groups'):
+    if not p.get('groups') and p.get('problem'):
         L += [f'### {p["problem"][0]}'] + [f'- {strip(x)}' for x in p['problem'][1]] + ['']
         L += [f'### {p["solution"][0]}'] + [f'- {strip(x)}' for x in p['solution'][1]] + ['']
-    for m in re.finditer(r'<table class="dt">(.*?)</table>', p.get('extra', ''), re.S):
+    for m in re.finditer(r'<div class="prose">(.*?)</div>', p.get('extra', ''), re.S):
+        for t, body in re.findall(r'<(h2|h3|p|li)[^>]*>(.*?)</\1>', m.group(1), re.S):
+            L.append({'h2': '### ', 'h3': '#### ', 'li': '- ', 'p': ''}[t] + strip(body))
+        L.append('')
+    for m in re.finditer(r'<table class="dt[^"]*">(.*?)</table>', p.get('extra', ''), re.S):
         rows = re.findall(r'<tr>(.*?)</tr>', m.group(1), re.S)
         for i, r in enumerate(rows):
             cells = [strip(c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.S)]
