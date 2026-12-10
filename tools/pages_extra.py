@@ -9,13 +9,13 @@ SAFE = 'Wir richten den Roboter nach den geltenden Regeln der Maschinensicherhei
 
 # shorter titles (Google cuts at about 60 characters) and descriptions (about 155)
 TITLES = {
- 'ki-produktionsautomatisierung': 'Produktionsautomatisierung mit KI | Ackermann Robotics',
+ 'ki-produktionsautomatisierung': 'KI in der Produktion: Automatisierung mit KI-Robotern',
  'automatisierung-stuttgart': 'Automatisierung Stuttgart &amp; Reutlingen | Ackermann Robotics',
  'roboter-mieten': 'Roboter mieten für die Produktion | Ackermann Robotics',
  'produktionshelfer-gesucht': 'Produktionshelfer gesucht? Roboter statt Neueinstellung',
  'kartons-aufrichten-automatisieren': 'Kartons aufrichten automatisieren | Ackermann Robotics',
  'kommissionieren-automatisieren': 'Kommissionieren automatisieren | Ackermann Robotics',
- 'pick-and-place-automatisieren': 'Pick and Place automatisieren | Ackermann Robotics',
+ 'pick-and-place-automatisieren': 'Pick-and-Place-Roboter mit KI | Ackermann Robotics',
  'kognitive-robotik': 'Kognitive Robotik einfach erklärt | Ackermann Robotics',
  'physical-ai-produktion': 'Physical AI in der Produktion | Ackermann Robotics',
  'roboter-kosten': 'Was kostet ein Roboter in der Produktion? Kaufen vs. mieten',
@@ -258,9 +258,9 @@ def extend(PAGES, VS, CARD, DT):
 
      # ---------------------------------------------------------------- no-code teaching
      dict(slug='roboter-ohne-programmierung', nav='Roboter ohne Programmierung',
-      title='Roboter ohne Programmierung anlernen | Ackermann Robotics',
+      title='Roboter teachen ohne Programmierung | Ackermann Robotics',
       desc='Roboter ohne Programmierkenntnisse einrichten: der Unterschied zwischen Teach-in, Handführung und Lernen durch Vormachen, und was das für Sie heißt.',
-      eyebrow='Technologie', h1='Roboter ohne Programmierung. Vormachen statt Code.',
+      eyebrow='Technologie', h1='Roboter teachen ohne Programmierung. Vormachen statt Code.',
       lead='Bisher brauchte jeder Roboter jemanden, der ihn programmiert oder teacht. Kognitive Roboter lernen anders: Ihr Team macht die Aufgabe vor, die KI lernt daraus und passt die Bewegung an, wenn ein Teil anders liegt.',
       img='hero', alt='KI-Roboter lernt eine Aufgabe in der Produktion',
       problem=('Wie Roboter bisher eingerichtet werden.', ['Programmieren: Ein Spezialist schreibt jede Bewegung als Programm.', 'Teach-in: Jeder Punkt der Bahn wird mit dem Handbediengerät angefahren und gespeichert.', 'Handführung beim Cobot: schneller, aber der Roboter fährt danach dieselbe starre Bahn.', 'In allen drei Fällen gilt: Liegt das Teil anders, stimmt die Bahn nicht mehr.']),

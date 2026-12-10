@@ -307,8 +307,8 @@ UPGRADES = {
         desc='Verpacken automatisieren: Delta-Roboter, Roboterzelle, Cobot oder KI-Roboter? Was zu welchem Produkt passt, was es kostet und wo die Grenzen liegen.',
         extra=verpacken_extra, faq=VERPACKEN_FAQ),
     'roboter-mieten': dict(
-        title='Roboter mieten: Kosten, Modelle und Vertrag (2026)',
-        desc='Roboter mieten statt kaufen: Mietmodelle im Vergleich, was eine Robotermiete wirklich kostet, was in den Vertrag gehört und wann sich Kaufen doch lohnt.',
+        title='Roboter und Roboterarm mieten: Kosten, Modelle (2026)',
+        desc='Roboter und Roboterarm mieten statt kaufen: Mietmodelle im Vergleich, was eine Robotermiete wirklich kostet, was in den Vertrag gehört und wann sich Kaufen doch lohnt.',
         extra=mieten_extra, faq=MIETEN_FAQ),
     'roboter-kosten': dict(
         title='Was kostet ein Roboter? Preise und Kosten 2026',

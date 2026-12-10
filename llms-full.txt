@@ -2,7 +2,7 @@
 
 > KI-Roboter für die Produktion als Robotics as a Service. Sitz: Stuttgart-Botnang. Markt: Deutschland, Österreich, Schweiz. Kontakt: info@ackermann-robotics.org, +49 151 14162414. Stand: 2026-12-10
 
-## Produktionsautomatisierung mit KI. Für Handgriffe, die bisher Handarbeit waren.
+## KI in der Produktion. Für Handgriffe, die bisher Handarbeit waren.
 URL: https://ackermann-robotics.org/ki-produktionsautomatisierung/
 
 Klassische Automatisierung lohnt sich bei großen Stückzahlen und immer gleichen Teilen. KI-Roboter schließen die Lücke: Sie sehen mit Kameras, lernen neue Aufgaben durch Vormachen und kommen mit Varianten klar. Wir installieren und betreiben sie in Ihrer Produktion, ohne Investition.
@@ -64,7 +64,7 @@ Unser Sitz ist in Stuttgart-Botnang, unsere Techniker arbeiten im Raum Reutlinge
 **Sind Sie auch in Reutlingen und Metzingen vor Ort?** Ja, dort arbeiten unsere Techniker. Robotik in Reutlingen, Metzingen und Tübingen
 
 
-## Roboter mieten statt kaufen.
+## Roboterarm mieten statt kaufen.
 URL: https://ackermann-robotics.org/roboter-mieten/
 
 Mehr als Miete: Sie bekommen einen kognitiven Roboter, der eine Aufgabe in Ihrer Produktion übernimmt. Wir installieren, betreiben und warten ihn. Sie zahlen eine feste Monatsgebühr, erst wenn er zuverlässig läuft, und immer weniger als die Stelle heute kostet.
@@ -319,7 +319,7 @@ Unser kognitiver Roboter stellt Teilesätze für die Montage zusammen. Er greift
 **Ist das ein Kommissionierroboter fürs Lager?** Nein. Kommissionierroboter im Lager holen Ware aus Regalen. Unser Roboter stellt an einem festen Arbeitsplatz Teilesätze für Montage und Versand zusammen.
 
 
-## Teile umsetzen automatisieren. Auch aus dem ungeordneten Behälter.
+## Pick-and-Place-Roboter mit KI. Auch aus dem ungeordneten Behälter.
 URL: https://ackermann-robotics.org/pick-and-place-automatisieren/
 
 Unser kognitiver Roboter setzt Teile zwischen Behältern, Bändern und Maschinen um. Er sieht, wo das Teil liegt, und greift es, ohne dass Sie Vorrichtungen bauen müssen.
@@ -735,7 +735,7 @@ Klassische Automatisierung rechnet sich über die Stückzahl. Bei vielen Variant
 **Was kostet das?** Keine Investition. Die Monatsgebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet, und startet erst, wenn der Roboter zuverlässig läuft. Kaufen und Mieten im Vergleich
 
 
-## Roboter ohne Programmierung. Vormachen statt Code.
+## Roboter teachen ohne Programmierung. Vormachen statt Code.
 URL: https://ackermann-robotics.org/roboter-ohne-programmierung/
 
 Bisher brauchte jeder Roboter jemanden, der ihn programmiert oder teacht. Kognitive Roboter lernen anders: Ihr Team macht die Aufgabe vor, die KI lernt daraus und passt die Bewegung an, wenn ein Teil anders liegt.
