@@ -764,9 +764,49 @@ Bisher brauchte jeder Roboter jemanden, der ihn programmiert oder teacht. Kognit
 
 **Wie oft muss die Aufgabe vorgemacht werden?** Das hängt von der Aufgabe ab. Die Aufnahme ist für Sie kostenlos.
 
-**Was ist der Unterschied zu einem Cobot?** Ein Cobot ist ein Roboter, der dafür gebaut ist, nah am Menschen zu arbeiten. Wie er eine Aufgabe lernt, ist damit nicht gesagt: Die meisten Cobots fahren fest eingelernte Bahnen. Kognitive Robotik beschreibt, wie der Roboter lernt und sich anpasst. Mehr zu kognitiver Robotik
+**Was ist der Unterschied zu einem Cobot?** Ein Cobot ist ein Roboter, der dafür gebaut ist, nah am Menschen zu arbeiten. Wie er eine Aufgabe lernt, ist damit nicht gesagt: Die meisten Cobots fahren fest eingelernte Bahnen. Kognitive Robotik beschreibt, wie der Roboter lernt und sich anpasst. Cobot oder KI-Roboter?
 
 **Was passiert bei einer neuen Variante?** Ihr Team macht sie kurz vor. Das Nachtrainieren ist in der Gebühr enthalten.
+
+
+## Cobot oder KI-Roboter? Was zu Ihrer Aufgabe passt.
+URL: https://ackermann-robotics.org/cobot-oder-ki-roboter/
+
+Ein Cobot ist ein kollaborativer Roboter: gebaut, um nah am Menschen zu arbeiten. Das sagt etwas über die Sicherheit, nicht darüber, wie er eine Aufgabe lernt. Die meisten Cobots fahren fest eingelernte Bahnen. Ein KI-Roboter sieht, wo das Teil liegt, und lernt durch Vormachen.
+
+### Wo ein klassischer Cobot an Grenzen stößt.
+- Das Teil muss immer gleich liegen, sonst stimmt die eingelernte Bahn nicht.
+- Jede neue Variante heißt: neu teachen.
+- Sie kaufen den Arm. Greifer, Kameras, Vorrichtungen, Integration und Wartung kommen dazu.
+- Jemand in Ihrem Betrieb muss ihn einrichten und betreuen.
+
+### Was ein KI-Roboter anders macht.
+- Kameras zeigen ihm, wo das Teil liegt.
+- Ihr Team macht die Aufgabe vor, die KI lernt daraus.
+- Neue Varianten lernt er durch kurzes Vormachen.
+- Wir installieren, betreiben und warten ihn. Sie zahlen eine feste Monatsgebühr.
+
+|  | Klassischer Cobot | KI-Roboter von Ackermann |
+| --- | --- | --- |
+| Arbeitet nah am Menschen | ja, nach Gefährdungsbeurteilung | ja, nach Gefährdungsbeurteilung |
+| Einrichten | Teach-in oder Handführung | Vormachen mit dem Handgreifer |
+| Teil liegt anders | ohne Kamerasystem: Fehlgriff | die Kamera findet das Teil |
+| Neue Variante | neu teachen | kurz vormachen, inklusive |
+| Kosten | Kauf: Arm 20.000 bis 50.000 €, plus Greifer und Integration | keine Investition, Monatsgebühr unter 70 % der Stellenkosten |
+| Betrieb | Ihr Team | wir, mit Fernbetreuung in Ihren Produktionszeiten |
+
+### Fragen und Antworten
+**Was ist ein Cobot?** Ein kollaborativer Roboter, gebaut, um mit Menschen im selben Bereich zu arbeiten. Er begrenzt Kraft und Geschwindigkeit, damit eine Berührung nicht gefährlich wird. Ob er ohne Schutzzaun arbeiten darf, entscheidet die Gefährdungsbeurteilung.
+
+**Was kostet ein Cobot?** Als Arm mit Steuerung meist 20.000 bis 50.000 €. Mit Greifer, Kameras, Sicherheit und Integration wird daraus schnell ein Vielfaches. Roboter-Kosten im Detail
+
+**Kann man einen Cobot mieten?** Ja. Bei reinen Mietmodellen zahlen Sie die Hardware monatlich, Einrichtung und Betrieb bleiben meist bei Ihnen. Bei uns sind Einrichten, Betrieb und Wartung in der Monatsgebühr enthalten. Roboter mieten
+
+**Ist ein KI-Roboter auch ein Cobot?** Das schließt sich nicht aus. Cobot beschreibt, wie sicher der Roboter neben Menschen arbeitet. KI beschreibt, wie er lernt. Wir setzen oft Cobot-Arme ein und steuern sie mit KI.
+
+**Welche Teile schafft der Roboter?** Teile bis etwa 1 bis 2 kg in einem Arbeitsbereich von rund einem Quadratmeter. Eckdaten und Grenzen
+
+**Was kostet das?** Keine Investition. Die Monatsgebühr liegt immer unter 70 % dessen, was die Stelle Sie heute kostet, und startet erst, wenn der Roboter zuverlässig läuft. Kaufen und Mieten im Vergleich
 
 
 ## Förderung für Ihr Automatisierungsprojekt in Baden-Württemberg.

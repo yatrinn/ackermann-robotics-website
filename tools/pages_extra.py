@@ -274,8 +274,34 @@ def extend(PAGES, VS, CARD, DT):
        + '</div></section>',
       faq=[('Brauchen unsere Mitarbeiter eine Schulung?', 'Nein. Sie machen die Aufgabe so vor, wie sie sie heute erledigen. Wir sind bei der Aufnahme dabei.'),
            ('Wie oft muss die Aufgabe vorgemacht werden?', 'Das hängt von der Aufgabe ab. Die Aufnahme ist für Sie kostenlos.'),
-           ('Was ist der Unterschied zu einem Cobot?', 'Ein Cobot ist ein Roboter, der dafür gebaut ist, nah am Menschen zu arbeiten. Wie er eine Aufgabe lernt, ist damit nicht gesagt: Die meisten Cobots fahren fest eingelernte Bahnen. Kognitive Robotik beschreibt, wie der Roboter lernt und sich anpasst. <a href="/kognitive-robotik/">Mehr zu kognitiver Robotik</a>'),
+           ('Was ist der Unterschied zu einem Cobot?', 'Ein Cobot ist ein Roboter, der dafür gebaut ist, nah am Menschen zu arbeiten. Wie er eine Aufgabe lernt, ist damit nicht gesagt: Die meisten Cobots fahren fest eingelernte Bahnen. Kognitive Robotik beschreibt, wie der Roboter lernt und sich anpasst. <a href="/cobot-oder-ki-roboter/">Cobot oder KI-Roboter?</a>'),
            ('Was passiert bei einer neuen Variante?', 'Ihr Team macht sie kurz vor. Das Nachtrainieren ist in der Gebühr enthalten.')]),
+
+     # ---------------------------------------------------------------- cobot vs. AI robot
+     dict(slug='cobot-oder-ki-roboter', nav='Cobot oder KI-Roboter',
+      title='Cobot: Kosten, Einsatz und Grenzen (2026)',
+      desc='Was ein Cobot ist, was er 2026 kostet, wo er passt und wo nicht. Und wann ein KI-Roboter, der durch Vormachen lernt, die bessere Wahl ist.',
+      eyebrow='Kollaborative Roboter', h1='Cobot oder KI-Roboter? Was zu Ihrer Aufgabe passt.',
+      lead='Ein Cobot ist ein kollaborativer Roboter: gebaut, um nah am Menschen zu arbeiten. Das sagt etwas über die Sicherheit, nicht darüber, wie er eine Aufgabe lernt. Die meisten Cobots fahren fest eingelernte Bahnen. Ein KI-Roboter sieht, wo das Teil liegt, und lernt durch Vormachen.',
+      img='hero', alt='KI-Roboterarm greift Teile an einem Arbeitsplatz in der Produktion',
+      problem=('Wo ein klassischer Cobot an Grenzen stößt.', ['Das Teil muss immer gleich liegen, sonst stimmt die eingelernte Bahn nicht.', 'Jede neue Variante heißt: neu teachen.', 'Sie kaufen den Arm. Greifer, Kameras, Vorrichtungen, Integration und Wartung kommen dazu.', 'Jemand in Ihrem Betrieb muss ihn einrichten und betreuen.']),
+      solution=('Was ein KI-Roboter anders macht.', ['Kameras zeigen ihm, wo das Teil liegt.', 'Ihr Team macht die Aufgabe vor, die KI lernt daraus.', 'Neue Varianten lernt er durch kurzes Vormachen.', 'Wir installieren, betreiben und warten ihn. Sie zahlen eine feste Monatsgebühr.']),
+      extra='<section><div class="wrap"><div class="sec-head"><h2>Cobot und KI-Roboter im Vergleich.</h2><p>Das schließt sich nicht aus: Die Arme kaufen wir zu, oft sind es selbst Cobots. Der Unterschied liegt in der KI und darin, wer den Betrieb übernimmt.</p></div>'
+       + DT(['', 'Klassischer Cobot', 'KI-Roboter von Ackermann'], [
+          ['Arbeitet nah am Menschen', 'ja, nach Gefährdungsbeurteilung', 'ja, nach Gefährdungsbeurteilung'],
+          ['Einrichten', 'Teach-in oder Handführung', 'Vormachen mit dem Handgreifer'],
+          ['Teil liegt anders', 'ohne Kamerasystem: Fehlgriff', 'die Kamera findet das Teil'],
+          ['Neue Variante', 'neu teachen', 'kurz vormachen, inklusive'],
+          ['Kosten', 'Kauf: Arm 20.000 bis 50.000&nbsp;€, plus Greifer und Integration', 'keine Investition, Monatsgebühr unter 70&nbsp;% der Stellenkosten'],
+          ['Betrieb', 'Ihr Team', 'wir, mit Fernbetreuung in Ihren Produktionszeiten']])
+       + '<p>Ein klassischer Cobot ist die bessere Wahl, wenn immer dasselbe Teil an derselben Stelle liegt, Sie den Roboter kaufen wollen und jemand im Haus ihn betreut. <a href="/roboter-kosten/">Roboter-Kosten im Detail</a></p>'
+       + '</div></section>',
+      faq=[('Was ist ein Cobot?', 'Ein kollaborativer Roboter, gebaut, um mit Menschen im selben Bereich zu arbeiten. Er begrenzt Kraft und Geschwindigkeit, damit eine Berührung nicht gefährlich wird. Ob er ohne Schutzzaun arbeiten darf, entscheidet die Gefährdungsbeurteilung.'),
+           ('Was kostet ein Cobot?', 'Als Arm mit Steuerung meist 20.000 bis 50.000&nbsp;€. Mit Greifer, Kameras, Sicherheit und Integration wird daraus schnell ein Vielfaches. <a href="/roboter-kosten/">Roboter-Kosten im Detail</a>'),
+           ('Kann man einen Cobot mieten?', 'Ja. Bei reinen Mietmodellen zahlen Sie die Hardware monatlich, Einrichtung und Betrieb bleiben meist bei Ihnen. Bei uns sind Einrichten, Betrieb und Wartung in der Monatsgebühr enthalten. <a href="/roboter-mieten/">Roboter mieten</a>'),
+           ('Ist ein KI-Roboter auch ein Cobot?', 'Das schließt sich nicht aus. Cobot beschreibt, wie sicher der Roboter neben Menschen arbeitet. KI beschreibt, wie er lernt. Wir setzen oft Cobot-Arme ein und steuern sie mit KI.'),
+           ('Welche Teile schafft der Roboter?', 'Teile bis etwa 1 bis 2&nbsp;kg in einem Arbeitsbereich von rund einem Quadratmeter. <a href="/was-kann-der-roboter/">Eckdaten und Grenzen</a>'),
+           ('Was kostet das?', PRICE)]),
 
      # ---------------------------------------------------------------- funding BW
      dict(slug='foerderung-automatisierung-baden-wuerttemberg', nav='Förderung Baden-Württemberg',

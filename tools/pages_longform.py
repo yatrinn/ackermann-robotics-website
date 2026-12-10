@@ -332,8 +332,9 @@ RELATED = {
     'produktionshelfer-kosten': ['zeitarbeit-alternative-produktion', 'produktionshelfer-gesucht', 'roboter-kosten', 'roboter-mieten', 'produktionshelfer-deutschland', 'produktionshelfer-baden-wuerttemberg', 'was-kann-der-roboter'],
     'kartons-aufrichten-automatisieren': ['verpacken-automatisieren', 'konfektionierung-automatisieren', 'kommissionieren-automatisieren', 'produktionshelfer-kosten', 'roboter-kosten', 'was-kann-der-roboter'],
     'verpacken-automatisieren': ['kartons-aufrichten-automatisieren', 'konfektionierung-automatisieren', 'kommissionieren-automatisieren', 'pick-and-place-automatisieren', 'roboter-kosten', 'produktionshelfer-kosten'],
-    'roboter-mieten': ['roboter-kosten', 'robotics-as-a-service', 'produktionshelfer-kosten', 'zeitarbeit-alternative-produktion', 'foerderung-automatisierung-baden-wuerttemberg', 'was-kann-der-roboter'],
-    'roboter-kosten': ['roboter-mieten', 'produktionshelfer-kosten', 'robotics-as-a-service', 'foerderung-automatisierung-baden-wuerttemberg', 'zeitarbeit-alternative-produktion', 'ki-produktionsautomatisierung'],
+    'roboter-mieten': ['roboter-kosten', 'robotics-as-a-service', 'produktionshelfer-kosten', 'cobot-oder-ki-roboter', 'foerderung-automatisierung-baden-wuerttemberg', 'was-kann-der-roboter'],
+    'roboter-kosten': ['roboter-mieten', 'produktionshelfer-kosten', 'cobot-oder-ki-roboter', 'robotics-as-a-service', 'foerderung-automatisierung-baden-wuerttemberg', 'ki-produktionsautomatisierung'],
+    'cobot-oder-ki-roboter': ['roboter-kosten', 'roboter-mieten', 'roboter-ohne-programmierung', 'kognitive-robotik', 'was-kann-der-roboter', 'pick-and-place-automatisieren'],
     'maschinenbeschickung-automatisieren': ['pick-and-place-automatisieren', 'bin-picking', 'automatisierung-kunststoffverarbeitung', 'kleine-losgroessen-automatisieren', 'roboter-kosten', 'was-kann-der-roboter'],
 }
 CORE = ['produktionshelfer-kosten', 'kartons-aufrichten-automatisieren', 'verpacken-automatisieren', 'roboter-mieten', 'roboter-kosten', 'ki-produktionsautomatisierung']

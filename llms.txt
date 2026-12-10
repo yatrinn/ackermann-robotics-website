@@ -26,6 +26,7 @@
 - [Alternative to temporary staffing in production](https://ackermann-robotics.org/zeitarbeit-alternative-produktion/)
 - [Automating small batch sizes (high mix, low volume)](https://ackermann-robotics.org/kleine-losgroessen-automatisieren/)
 - [Robots without programming: learning by demonstration](https://ackermann-robotics.org/roboter-ohne-programmierung/)
+- [Cobot or AI robot? Costs, use cases and limits of collaborative robots](https://ackermann-robotics.org/cobot-oder-ki-roboter/): classic cobot vs. AI robot that learns by demonstration
 - [Automate machine tending](https://ackermann-robotics.org/maschinenbeschickung-automatisieren/)
 - [Automate co-packing: sets, displays, repacking](https://ackermann-robotics.org/konfektionierung-automatisieren/)
 - [Automation for plastics processors](https://ackermann-robotics.org/automatisierung-kunststoffverarbeitung/)
